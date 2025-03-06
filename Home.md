@@ -6,7 +6,7 @@
       src="https://github.com/user-attachments/assets/870fa751-cd9e-44fa-87ec-4a2195f45180"
       style="width: 100px; height: 100px"
     />
-    <h1>💬 타임페이퍼은 이런 서비스에요</h1>
+    <h1>💬 타임페이퍼는 이런 서비스에요</h1>
     <h2>주제</h2>
     <p>디지털 타임캡슐로 메시지와 추억을 간편히 기록·공유하는 서비스</p>
     <h2>설명</h2>
