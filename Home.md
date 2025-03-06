@@ -2,6 +2,10 @@
   <body>
     <h1>⭐프로젝트 이름</h1>
     <h3>🕰️ 타임페이퍼(TimePaper)</h3>
+    <img
+      src="https://github.com/user-attachments/assets/a57728ab-08d6-48d9-b7a9-8d50c1ce3b33"
+      style="width: 100px; height: 100px"
+    />
     <h1>💬 타임페이퍼은 이런 서비스에요</h1>
     <h2>주제</h2>
     <p>디지털 타임캡슐로 메시지와 추억을 간편히 기록·공유하는 서비스</p>
