@@ -21,7 +21,7 @@
       <thead>
         <tr>
           <td>김동훈</td>
-          <td>오예진</td>
+          <td><a href="https://github.com/lxodud오예진</td>
           <td><a href="https://github.com/DaeJungYoon">윤대정</a></td>
           <td>이태영</td>
           <td>최원호</td>
