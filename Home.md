@@ -17,5 +17,32 @@
       기억을 간편하게 저장하고 공유할 수 있습니다
     </p>
     <h1>👶팀원들</h1>
+ <table border="1" style="border-collapse: collapse; width: 100%;">
+      <thead>
+        <tr>
+          <td>김동훈</td>
+          <td>오예진</td>
+          <td>윤대정</td>
+          <td>이태영</td>
+          <td>최원호</td>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>사진</td>
+          <td>사진</td>
+          <td>사진</td>
+          <td>사진</td>
+          <td>사진</td>
+        </tr>
+        <tr>
+          <td>기타 링크</td>
+          <td>기타 링크</td>
+          <td>기타 링크</td>
+          <td>기타 링크</td>
+          <td>기타 링크</td>
+        </tr>
+      </tbody>
+    </table>
   </body>
 </html>
