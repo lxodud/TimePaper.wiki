@@ -20,11 +20,11 @@
  <table border="1" style="border-collapse: collapse; width: 100%;">
       <thead>
         <tr>
-          <td>김동훈</td>
-          <td><a href="https://github.com/lxodud오예진</td>
+          <td><a href="https://github.com/hnihoon">김동훈</a></td>
+          <td><a href="http://github.com/devyejin">오예진</a></td>
           <td><a href="https://github.com/DaeJungYoon">윤대정</a></td>
-          <td>이태영</td>
-          <td>최원호</td>
+          <td><a href="https://github.com/lxodud">이태영</a></td>
+          <td><a href="https://github.com/Wonnho">최원호</a></td>
         </tr>
       </thead>
       <tbody>
