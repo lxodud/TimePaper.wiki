@@ -1,18 +1,20 @@
-# Branch 전략
+# 📄Git Convention
+
+## Branch 전략
 - main 브랜치는 **항상 배포할 수 있는 상태를 유지하며, 직접 커밋하지 않는다.**
 - **GitHub Flow를 기반으로 브랜치를 관리한다.**
 - GitHub 브랜치와 이슈는 연동하여 함께 관리한다.
 
-# Branch 이름 컨벤션
+## Branch 이름 컨벤션
 - Jira를 활용하여 Branch 생성
 - 커밋 컨벤션/이슈번호-작업주제
 - ex) feat/SSD-60-포스트잇-생성-API-구현
 
-# Commit 규칙
+## Commit 규칙
 - 작은 단위로 **자주 커밋한다.**
 - Jira 이슈와 연동하고, 팀에서 **커밋 메시지 규칙을 정하고 따른다.**
 
-# Commit 컨벤션
+## Commit 컨벤션
 ---
 - Husky를 활용한 commit 메세지 템플릿 사용
 
